@@ -1,0 +1,272 @@
+[
+  {
+    "id": "P01",
+    "name": "Aurelia Vintage Square",
+    "category": "Square Hijab",
+    "price": 170000,
+    "description": "Aurelia Vintage Square menghadirkan motif floral klasik dengan sentuhan ornamen vintage yang elegan. Terbuat dari bahan premium voal yang ringan, lembut, dan nyaman digunakan. Memiliki ukuran 115 × 115 cm sehingga mudah dibentuk menjadi berbagai gaya hijab.",
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#f4e7d3",
+        "image": "products/P01_1.png"
+      },
+      {
+        "name": "Dark Brown",
+        "hex": "#4c3a2c",
+        "image": "products/P01_2.png"
+      },
+      {
+        "name": "Tan",
+        "hex": "#bb8f6e",
+        "image": "products/P01_3.png"
+      },
+      {
+        "name": "Pink",
+        "hex": "#ec9c9d",
+        "image": "products/P01_4.png"
+      }
+    ],
+    "thumb": "thumbs/P01.png"
+  },
+  {
+    "id": "P02",
+    "name": "Rosé Latte",
+    "category": "Square Hijab",
+    "price": 95000,
+    "description": "Rosé Latte memiliki kesan feminin dan manis. Desainnya menciptakan tampilan yang anggun dan elegan. Terbuat dari bahan premium voal yang ringan, lembut, dan nyaman digunakan. Dengan ukuran 115 × 115 cm.",
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#624022",
+        "image": "products/P02_1.png"
+      },
+      {
+        "name": "Rose",
+        "hex": "#b58a87",
+        "image": "products/P02_2.png"
+      },
+      {
+        "name": "Cream",
+        "hex": "#ded2c3",
+        "image": "products/P02_3.png"
+      },
+      {
+        "name": "Sand",
+        "hex": "#d0af92",
+        "image": "products/P02_4.png"
+      }
+    ],
+    "thumb": "thumbs/P02.png"
+  },
+  {
+    "id": "P03",
+    "name": "Blush Garden",
+    "category": "Square Hijab",
+    "price": 70000,
+    "description": "Blush Garden menghadirkan motif bunga dan dedaunan yang memberikan kesan segar, natural, dan menawan. Menggunakan bahan premium voal yang ringan, lembut, dan nyaman digunakan. Memiliki ukuran 115 × 115 cm.",
+    "colors": [
+      {
+        "name": "Mauve",
+        "hex": "#795c5f",
+        "image": "products/P03_1.png"
+      },
+      {
+        "name": "Olive",
+        "hex": "#a69658",
+        "image": "products/P03_2.png"
+      },
+      {
+        "name": "Yellow",
+        "hex": "#fadf7f",
+        "image": "products/P03_3.png"
+      },
+      {
+        "name": "Light Blue",
+        "hex": "#b1d4e0",
+        "image": "products/P03_4.png"
+      }
+    ],
+    "thumb": "thumbs/P03.png"
+  },
+  {
+    "id": "P04",
+    "name": "Botanical Floral",
+    "category": "Pashmina Flowy",
+    "price": 85000,
+    "description": "Botanical Floral Pashmina menghadirkan keindahan motif floral dengan sentuhan warna alam yang lembut dan menawan. Terbuat dari bahan premium silk yang ringan, lembut, dan nyaman digunakan. Memiliki ukuran 180 × 75 cm sehingga mudah dibentuk menjadi berbagai gaya hijab.",
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#f4e7d3",
+        "image": "products/P04_1.png"
+      },
+      {
+        "name": "Caramel",
+        "hex": "#7f5836",
+        "image": "products/P04_2.png"
+      },
+      {
+        "name": "Light Blue",
+        "hex": "#b1d4e0",
+        "image": "products/P04_3.png"
+      },
+      {
+        "name": "Slate Grey",
+        "hex": "#a7a6aa",
+        "image": "products/P04_4.png"
+      }
+    ],
+    "thumb": "thumbs/P04.png"
+  },
+  {
+    "id": "P05",
+    "name": "Roselle Bloom",
+    "category": "Pashmina Flowy",
+    "price": 185000,
+    "description": "Roselle Bloom Pashmina merupakan koleksi kerudung dengan motif floral yang elegan dan menawan. Terbuat dari bahan premium polyester yang ringan, lembut, dan nyaman digunakan. Memiliki ukuran 180 × 75 cm sehingga mudah dibentuk menjadi berbagai gaya hijab.",
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#655c51",
+        "image": "products/P05_1.png"
+      },
+      {
+        "name": "Lilac",
+        "hex": "#d0c3f1",
+        "image": "products/P05_2.png"
+      },
+      {
+        "name": "Sage",
+        "hex": "#c8dbbe",
+        "image": "products/P05_3.png"
+      },
+      {
+        "name": "Pink",
+        "hex": "#ec9c9d",
+        "image": "products/P05_4.png"
+      }
+    ],
+    "thumb": "thumbs/P05.png"
+  },
+  {
+    "id": "P06",
+    "name": "Ethnic Paisley",
+    "category": "Pashmina Flowy",
+    "price": 100000,
+    "description": "Perpaduan motif dekoratif memberikan kesan mewah, klasik, dan berkarakter. Terbuat dari bahan premium polyester yang ringan, lembut, dan nyaman digunakan. Ukuran 180 × 75 cm sehingga mudah dibentuk menjadi berbagai gaya hijab.",
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#9c2438",
+        "image": "products/P06_1.png"
+      },
+      {
+        "name": "Brown",
+        "hex": "#624338",
+        "image": "products/P06_2.png"
+      },
+      {
+        "name": "Beige",
+        "hex": "#d6bfa8",
+        "image": "products/P06_3.png"
+      },
+      {
+        "name": "Rose",
+        "hex": "#c98784",
+        "image": "products/P06_4.png"
+      }
+    ],
+    "thumb": "thumbs/P06.png"
+  },
+  {
+    "id": "P07",
+    "name": "Elvara Printed",
+    "category": "Printed Collection",
+    "price": 90000,
+    "description": "Elvara Printed menghadirkan motif abstrak yang artistik dan memberikan kesan natural serta elegan. Terbuat dari bahan premium polyester yang ringan, lembut, dan praktis digunakan. Ukuran 180 × 75 cm, sehingga mudah dibentuk menjadi berbagai gaya hijab.",
+    "colors": [
+      {
+        "name": "Mauve",
+        "hex": "#795c5f",
+        "image": "products/P07_1.png"
+      },
+      {
+        "name": "Olive",
+        "hex": "#a69658",
+        "image": "products/P07_2.png"
+      },
+      {
+        "name": "Yellow",
+        "hex": "#fadf7f",
+        "image": "products/P07_3.png"
+      },
+      {
+        "name": "Gold",
+        "hex": "#d9b26f",
+        "image": "products/P07_4.png"
+      }
+    ],
+    "thumb": "thumbs/P07.png"
+  },
+  {
+    "id": "P08",
+    "name": "Nuance Noir",
+    "category": "Printed Collection",
+    "price": 115000,
+    "description": "Nuance Noir memiliki motif abstrak artistik yang memberikan tampilan unik dan modern. Terbuat dari bahan premium voal yang ringan dan nyaman digunakan. Dengan ukuran 180 × 75 cm, pashmina ini mudah ditata dan dibentuk menjadi berbagai gaya hijab.",
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#d6bfa8",
+        "image": "products/P08_1.png"
+      },
+      {
+        "name": "Mauve",
+        "hex": "#8b677d",
+        "image": "products/P08_2.png"
+      },
+      {
+        "name": "Orange",
+        "hex": "#e57e6c",
+        "image": "products/P08_3.png"
+      },
+      {
+        "name": "Dark Brown",
+        "hex": "#450f15",
+        "image": "products/P08_4.png"
+      }
+    ],
+    "thumb": "thumbs/P08.png"
+  },
+  {
+    "id": "P09",
+    "name": "Seraphine Printed",
+    "category": "Printed Collection",
+    "price": 75000,
+    "description": "Seraphine Printed menampilkan motif abstrak yang menciptakan kesan feminin serta menawan. Menggunakan bahan premium polyester yang ringan, lembut, dan nyaman digunakan. Memiliki ukuran 180 × 75 cm, sehingga mudah dibentuk dan dipadukan dengan berbagai outfit.",
+    "colors": [
+      {
+        "name": "Rust",
+        "hex": "#934713",
+        "image": "products/P09_1.png"
+      },
+      {
+        "name": "Beige",
+        "hex": "#d1beaf",
+        "image": "products/P09_2.png"
+      },
+      {
+        "name": "Olive",
+        "hex": "#a3966a",
+        "image": "products/P09_3.png"
+      },
+      {
+        "name": "Dark Brown",
+        "hex": "#442318",
+        "image": "products/P09_4.png"
+      }
+    ],
+    "thumb": "thumbs/P09.png"
+  }
+]

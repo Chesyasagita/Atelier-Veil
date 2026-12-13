@@ -1,0 +1,107 @@
+{
+  "_catatan": "Nilai 0-1 = seberapa serasi warna kerudung (per keluarga warna) dengan warna outfit. Boleh diubah.",
+  "weights": {
+    "color": 50,
+    "occasion": 30,
+    "mood": 20
+  },
+  "outfits": [
+    {
+      "name": "Blush Pink",
+      "hex": "#f4dfe6",
+      "harmony": {
+        "neutral_light": 0.75,
+        "neutral_dark": 0.85,
+        "warm": 0.7,
+        "pink": 0.9,
+        "red": 0.45,
+        "green": 0.8,
+        "blue": 0.7,
+        "yellow": 0.5,
+        "purple": 0.75
+      }
+    },
+    {
+      "name": "Rose Pink",
+      "hex": "#e0a3bb",
+      "harmony": {
+        "neutral_light": 0.85,
+        "neutral_dark": 0.8,
+        "warm": 0.6,
+        "pink": 0.55,
+        "red": 0.4,
+        "green": 0.8,
+        "blue": 0.7,
+        "yellow": 0.45,
+        "purple": 0.75
+      }
+    },
+    {
+      "name": "Powder Blue",
+      "hex": "#d6e6e7",
+      "harmony": {
+        "neutral_light": 0.8,
+        "neutral_dark": 0.85,
+        "warm": 0.85,
+        "pink": 0.85,
+        "red": 0.5,
+        "green": 0.7,
+        "blue": 0.75,
+        "yellow": 0.65,
+        "purple": 0.75
+      }
+    },
+    {
+      "name": "Pistachio",
+      "hex": "#c5cc82",
+      "harmony": {
+        "neutral_light": 0.85,
+        "neutral_dark": 0.8,
+        "warm": 0.85,
+        "pink": 0.75,
+        "red": 0.55,
+        "green": 0.7,
+        "blue": 0.7,
+        "yellow": 0.7,
+        "purple": 0.6
+      }
+    },
+    {
+      "name": "Olive",
+      "hex": "#97a138",
+      "harmony": {
+        "neutral_light": 0.9,
+        "neutral_dark": 0.85,
+        "warm": 0.85,
+        "pink": 0.55,
+        "red": 0.7,
+        "green": 0.55,
+        "blue": 0.6,
+        "yellow": 0.5,
+        "purple": 0.6
+      }
+    }
+  ],
+  "occasions": {
+    "Daily": {
+      "Square Hijab": 30,
+      "Printed Collection": 24,
+      "Pashmina Flowy": 20
+    },
+    "Campus / Work": {
+      "Square Hijab": 30,
+      "Pashmina Flowy": 27,
+      "Printed Collection": 18
+    },
+    "Formal": {
+      "Pashmina Flowy": 30,
+      "Square Hijab": 20,
+      "Printed Collection": 10
+    }
+  },
+  "moods": [
+    "Soft",
+    "Bold",
+    "Neutral"
+  ]
+}
